@@ -13,13 +13,13 @@ This project compares a TF-IDF + logistic regression model with an LLM (zero-sho
 
 Both methods were evaluated on the same fixed sample of 200 test messages. The LLM run used 58,080 tokens in total (about 290 tokens per message).
 
-With n = 200, the 95% confidence interval for accuracy is about ±3 percentage points, so the 1 pp difference between the two methods is **not significant**.
+With n = 200, the 95% confidence interval for accuracy is about ±3.5 percentage points (Wilson interval for the LLM: 0.886–0.958). Because both methods were scored on the same messages, they were also compared directly with McNemar's exact test: the baseline was right and the LLM wrong on 11 messages, the opposite on 9 (p = 0.82). The 1 pp difference is **not significant**.
 
 ## Data
 
 - **Dataset:** [Banking77](https://github.com/PolyAI-LDN/task-specific-datasets) by PolyAI: short customer messages to a bank, each labelled with one of 77 intents.
 - **Subset:** 10 intents, to keep the task focused and the LLM prompt short.
-- **Train / test:** the baseline is trained on the training split; both methods are evaluated on the same fixed sample of 200 test messages (`data/test_sample_200.csv`), never used for training or prompt design.
+- **Train / test:** the baseline is trained on the training split; both methods are evaluated on the same fixed sample of 200 test messages (`data/test_sample_200.csv`, 20 per intent), never used for training. The category descriptions in the prompt experiments were written after looking at errors on this sample (see the caveat below).
 
 ## Methods
 
@@ -35,7 +35,7 @@ With n = 200, the 95% confidence interval for accuracy is about ±3 percentage p
 - The prompt lists the 10 category names and asks for exactly one category in JSON format: `{"label": "<category>"}`. No training examples are included (zero-shot).
 - Settings: `temperature=0` for reproducible answers, JSON mode to enforce the output format, low reasoning effort to reduce tokens and latency.
 - **Validation:** an answer that is not valid JSON or not one of the 10 categories is counted as `INVALID` and treated as an error, not skipped.
-- For every message the label, response time and token usage are saved (`data/llm_zero_shot_results.csv`).
+- For every message the label, response time and token usage are saved (`data/llm_zero_shot_results.csv`). Output tokens include the model's reasoning tokens.
 
 ## Findings
 
@@ -46,6 +46,14 @@ With n = 200, the 95% confidence interval for accuracy is about ±3 percentage p
 
   With only the label names in the prompt, the model cannot see the subtle difference that the baseline learned from labelled examples. Some messages, such as "My transfer is pending", are genuinely ambiguous.
 - **The output format was reliable.** JSON mode plus validation gave 0 invalid answers out of 200.
+- **The comparison is not equal, and that is the main point.** The baseline learned from 1,445 labelled messages; the LLM saw none. A learning curve (baseline retrained on *n* examples per class, 5 random draws, full test set of 400 messages) shows how many labels the baseline needs:
+
+  | Examples per class | 5 | 10 | 20 | 50 | 100 | all (82–187) |
+  | --- | --- | --- | --- | --- | --- | --- |
+  | Baseline accuracy | 0.71 | 0.80 | 0.85 | 0.91 | 0.93 | 0.93 |
+
+  The baseline reaches the LLM's level only at around 100 labelled examples per class. The LLM's real advantage is that it needs no labelled data.
+- **Cost at scale is small.** At about 185 input and 105 output tokens per message, 1 million messages a month is about 290 million tokens, roughly $136 per month at Groq's December 2026 list price ($0.33 / $0.71 per million input / output tokens). The stronger arguments for the baseline are latency, determinism, no external dependency and no customer data leaving the company.
 - **Takeaway:** for a narrow task with enough labelled data, a classical model is a strong and cheap default. An LLM becomes more attractive when labelled data is scarce, categories change often, or the task needs language understanding beyond keywords. Either way, it should be compared against a baseline on the same held-out data before it is used.
 
 ## Prompt experiments
@@ -83,19 +91,21 @@ I tested two prompt changes against the zero-shot prompt, each on the same 200 t
 - Few-shot with targeted examples: pick training examples for the two confused transfer categories instead of random ones.
 - Confirm the prompt results on a fresh sample of test messages.
 - Compare a smaller model (`openai/gpt-oss-20b`) and a model running locally.
-- Estimate the cost of each approach at scale (for example, 1 million messages per month) from the measured token usage.
+- Use a separate dev set for prompt design, so the test set is used only once at the end.
+- Tune the baseline (regularisation C and n-gram range) with cross-validation on the training data.
 
 ## Project structure
 
 ```
 ├── data/
 │   ├── test_sample_200.csv            # fixed evaluation sample
+│   ├── baseline_sample_predictions.csv # baseline predictions on the sample (for McNemar's test)
 │   ├── llm_zero_shot_results.csv      # zero-shot LLM predictions, latency and tokens
 │   ├── llm_descriptions_results.csv   # prompt with category descriptions
 │   └── llm_few_shot_results.csv       # prompt with 2 examples per category
 ├── notebooks/
-│   ├── 01_baseline.ipynb              # TF-IDF + logistic regression
-│   ├── 02_llm_zero_shot.ipynb         # zero-shot LLM classification and evaluation
+│   ├── 01_baseline.ipynb              # TF-IDF + logistic regression, learning curve
+│   ├── 02_llm_zero_shot.ipynb         # zero-shot LLM, evaluation, McNemar vs baseline, cost
 │   └── 03_prompt_variants.ipynb       # prompt experiments and comparison
 ├── requirements.txt
 └── README.md
@@ -113,8 +123,8 @@ I tested two prompt changes against the zero-shot prompt, each on the same 200 t
    ```
    GROQ_API_KEY=your_key_here
    ```
-3. Run the notebooks in order: `01_baseline.ipynb`, `02_llm_zero_shot.ipynb`, then `03_prompt_variants.ipynb`.
+3. Run the notebooks in order: `01_baseline.ipynb`, `02_llm_zero_shot.ipynb`, then `03_prompt_variants.ipynb`. The API calls in notebooks 02 and 03 are commented out and the evaluation reads the saved results in `data/`, so no API key is needed to reproduce the analysis; uncomment them to rerun the LLM.
 
 ## Tools
 
-Python, pandas, scikit-learn, Jupyter, Groq API, Git.
+Python, pandas, scikit-learn, SciPy, Jupyter, Groq API, Git.
