@@ -1,0 +1,96 @@
+text,category,llm_label,seconds,in_tokens,out_tokens
+"I still have not received my new card, I ordered over a week ago.",card_arrival,card_arrival,0.671001672744751,189,28
+I ordered a card but it has not arrived. Help please!,card_arrival,card_arrival,0.3251492977142334,186,28
+Is there a way to know when my card will arrive?,card_arrival,card_arrival,0.4562206268310547,185,24
+Do you know if there is a tracking number for the new card you sent me?,card_arrival,card_arrival,0.18445849418640137,190,37
+i have not received my card,card_arrival,card_arrival,0.15664315223693848,179,28
+still waiting on that card,card_arrival,card_arrival,0.21301007270812988,178,38
+How long does a card delivery take?,card_arrival,card_arrival,0.33228230476379395,181,33
+still waiting on my new card,card_arrival,card_arrival,0.3990669250488281,179,32
+I am still waiting for my card after 1 week.  Is this ok?,card_arrival,card_arrival,0.1596994400024414,190,24
+I've been waiting longer than expected for my card.,card_arrival,card_arrival,0.35646653175354004,183,28
+Why hasn't my card been delivered?,card_arrival,card_arrival,0.3928864002227783,180,24
+My card still hasn't arrived after 2 weeks. Is it lost?,card_arrival,card_arrival,0.19495892524719238,187,27
+"I did not get my card yet, is it lost?",card_arrival,card_arrival,0.5285398960113525,185,127
+"My card has not arrived yet, where is it?",card_arrival,card_arrival,0.332866907119751,184,31
+What is the tracking number for my card that was mailed?,card_arrival,card_arrival,0.3261144161224365,185,35
+"I'm still waiting for delivery of my new card, why is it taking so long?",card_arrival,card_arrival,0.1311495304107666,190,24
+"I ordered a card a week ago, and it's still not here. What do I do?",card_arrival,card_arrival,0.14327669143676758,192,24
+Does the card you sent have a way to track to it?,card_arrival,card_arrival,0.3411860466003418,186,42
+What is the tracking number for the card you sent?,card_arrival,card_arrival,0.4296576976776123,184,36
+Where is the tracking number for the card you sent me?,card_arrival,card_arrival,0.3528716564178467,185,51
+I need to know your exchange rates.,exchange_rate,exchange_rate,0.39462995529174805,181,26
+What exchange rates do you offer?,exchange_rate,exchange_rate,0.38823676109313965,180,26
+How did you come up with your exchange rates?,exchange_rate,exchange_rate,0.15632152557373047,183,22
+Where do you guys acquire your exchange rate?,exchange_rate,exchange_rate,0.16282176971435547,182,26
+How do I find the exchange rate?,exchange_rate,exchange_rate,0.39925312995910645,181,29
+What are your international exchange rates?,exchange_rate,exchange_rate,0.41992998123168945,180,22
+what are exchange rates,exchange_rate,exchange_rate,0.31659793853759766,177,22
+What are the most current exchange rates?,exchange_rate,exchange_rate,0.3810558319091797,181,27
+Can you tell me where you get your exchange rates?,exchange_rate,exchange_rate,0.3329124450683594,184,26
+What currencies is an exchange rate calculated in?,exchange_rate,exchange_rate,0.297914981842041,182,39
+What is the base of the exchange rates?,exchange_rate,exchange_rate,0.39815306663513184,182,25
+The exchange rates are?,exchange_rate,exchange_rate,0.4066486358642578,178,37
+What is the exchange rate like?,exchange_rate,exchange_rate,0.3231377601623535,180,22
+Where did your guys exchange rates come from?,exchange_rate,exchange_rate,0.39104127883911133,182,22
+I'm trying to figure out the current exchange rate.,exchange_rate,exchange_rate,0.3861360549926758,183,22
+Can you tell me the foreign exchange rate?,exchange_rate,exchange_rate,0.27399373054504395,182,22
+why do your exchange rates change,exchange_rate,exchange_rate,0.17206263542175293,179,26
+What kind of foreign exchange rate will I get when I exchange my money?,exchange_rate,exchange_rate,0.4282233715057373,188,25
+What is my foreign exchange rate?,exchange_rate,exchange_rate,0.40164709091186523,180,22
+What is the current exchange rate for me?,exchange_rate,exchange_rate,0.4078972339630127,182,26
+I've tried my card a bunch of times and it never worked.,card_not_working,card_not_working,0.27340269088745117,186,33
+Why is my card not working?,card_not_working,card_not_working,0.41242408752441406,180,39
+Can you please identify the problem with my bank card?,card_not_working,card_not_working,0.33425021171569824,184,46
+How do I unblock my card using the app?,card_not_working,card_not_working,0.3706231117248535,183,45
+Help me.  My card doesn't work.,card_not_working,card_not_working,0.3791463375091553,182,26
+Can a card stop working?,card_not_working,card_not_working,0.33873939514160156,179,44
+I think my card is broken,card_not_working,card_not_working,0.18686246871948242,179,34
+Why isn't my card working?,card_not_working,card_not_working,0.3102610111236572,179,26
+My card was declined today when eating and I need to know what's wrong.,card_not_working,declined_card_payment,0.3389008045196533,188,39
+My actual card isn't working.,card_not_working,card_not_working,0.3988220691680908,179,31
+I broke my card,card_not_working,lost_or_stolen_card,0.26663970947265625,177,62
+My card stopped working,card_not_working,card_not_working,0.39362120628356934,177,27
+"My card is broke, what do I do?",card_not_working,card_not_working,0.18388152122497559,183,35
+"I tried using my card today and it's not working, can you help me?",card_not_working,card_not_working,0.17128992080688477,189,31
+My card stopped working when I use it,card_not_working,card_not_working,0.18457436561584473,181,36
+I can't use my card.,card_not_working,card_not_working,0.3237276077270508,179,30
+Need help with my card. It's not working.,card_not_working,card_not_working,0.3934800624847412,183,26
+I cannot use my card.,card_not_working,card_not_working,0.22156620025634766,179,26
+My card isn't working,card_not_working,card_not_working,0.2308638095855713,177,27
+"Could it be that I deactivated my card, its not working?",card_not_working,card_not_working,0.42273664474487305,187,38
+"My entire gym bag, including my wallet, was stolen out of my locker today. Everything in my wallet is gone - how do I block the card to make it can't be used?",lost_or_stolen_card,lost_or_stolen_card,0.39658355712890625,210,28
+"Someone stole my card. I need to report it stolen. I made a police report already, but how do I report it with you?",lost_or_stolen_card,lost_or_stolen_card,0.32152605056762695,201,29
+Oh no!  I lost my card!  Help!,lost_or_stolen_card,lost_or_stolen_card,0.33750081062316895,185,28
+Help.  I have a stolen card!,lost_or_stolen_card,lost_or_stolen_card,0.1962575912475586,182,28
+"card is lost, please help",lost_or_stolen_card,lost_or_stolen_card,0.33084559440612793,179,32
+How do I deal with a stolen card?,lost_or_stolen_card,lost_or_stolen_card,0.45814085006713867,182,41
+Can you freeze my card it was stolen,lost_or_stolen_card,lost_or_stolen_card,0.41316652297973633,181,32
+Help!  I can't find my card.,lost_or_stolen_card,lost_or_stolen_card,0.4289982318878174,182,28
+What should I do if I lost my card?,lost_or_stolen_card,lost_or_stolen_card,0.42877674102783203,183,31
+I need help with a lost card,lost_or_stolen_card,lost_or_stolen_card,0.3959324359893799,180,32
+I think I lost my card . I dont know how long it has been missing. Can you see if maybe someone else has been using it?,lost_or_stolen_card,lost_or_stolen_card,0.4214174747467041,202,28
+How can I freeze a stolen card?,lost_or_stolen_card,lost_or_stolen_card,0.2804257869720459,181,32
+What should I do if my card is missing?,lost_or_stolen_card,lost_or_stolen_card,0.22484397888183594,183,29
+My card was taken from me,lost_or_stolen_card,lost_or_stolen_card,0.37827205657958984,179,29
+How do I report my card lost or stolen?,lost_or_stolen_card,lost_or_stolen_card,0.2691652774810791,183,39
+My card is lost! What do I do now?,lost_or_stolen_card,lost_or_stolen_card,0.2416067123413086,184,32
+I'm in Spain and my stuff has been stolen. My card was with it and I need a new one shipped and the old one frozen.,lost_or_stolen_card,lost_or_stolen_card,0.35819244384765625,201,28
+How do I report a stolen card?,lost_or_stolen_card,lost_or_stolen_card,0.43173861503601074,181,32
+I cannot find my credit card.,lost_or_stolen_card,lost_or_stolen_card,0.38532185554504395,180,28
+My card got stolen!,lost_or_stolen_card,lost_or_stolen_card,0.20251250267028809,178,35
+I payed with a card and was charged an extra fee,card_payment_fee_charged,card_payment_fee_charged,0.39542603492736816,185,34
+Is there a reason I was charged a fee for using my card as payment? I've never had an extra fee before.,card_payment_fee_charged,card_payment_fee_charged,0.3219418525695801,197,31
+"Why do I get charged additional fees on some payments, but not others?",card_payment_fee_charged,card_payment_fee_charged,0.3319385051727295,188,42
+Why was I charged for card payment?,card_payment_fee_charged,card_payment_fee_charged,0.32665061950683594,181,31
+I would appreciate that someone let me know when there is an extra charge for payments. I was checking the app earlier and saying a charge on one of my payments that was additional that no one made me aware of before.,card_payment_fee_charged,card_payment_fee_charged,0.38196706771850586,217,41
+Why was I charged an extra fee when paying with my card?,card_payment_fee_charged,card_payment_fee_charged,0.35589170455932617,186,47
+im not sure what this charge is for,card_payment_fee_charged,card_payment_fee_charged,0.43857526779174805,181,51
+What is the fee charged with this card payment?,card_payment_fee_charged,card_payment_fee_charged,0.32779669761657715,183,34
+When would my card be charged an extra fee for a transaction?,card_payment_fee_charged,card_payment_fee_charged,0.21297740936279297,186,42
+"Can I check somewhere if there will be a fee on my payment or not? Seems you are charging in some cases, what's the pattern there?",card_payment_fee_charged,card_payment_fee_charged,0.23401618003845215,202,59
+Paying in card resulted in a fee,card_payment_fee_charged,card_payment_fee_charged,0.4284541606903076,180,41
+I paid with card and I think there was a fee applied.,card_payment_fee_charged,card_payment_fee_charged,0.3405282497406006,186,34
+How do I avoid getting charged a fee on my card?,card_payment_fee_charged,card_payment_fee_charged,0.40910816192626953,185,38
+Is there a fee when you pay with your card?,card_payment_fee_charged,card_payment_fee_charged,0.2602701187133789,184,34
+What fees apply when using a card?,card_payment_fee_charged,card_payment_fee_charged,0.28125810623168945,181,29
