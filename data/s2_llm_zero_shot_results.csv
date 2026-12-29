@@ -94,3 +94,98 @@ I paid with card and I think there was a fee applied.,card_payment_fee_charged,c
 How do I avoid getting charged a fee on my card?,card_payment_fee_charged,card_payment_fee_charged,0.40910816192626953,185,38
 Is there a fee when you pay with your card?,card_payment_fee_charged,card_payment_fee_charged,0.2602701187133789,184,34
 What fees apply when using a card?,card_payment_fee_charged,card_payment_fee_charged,0.28125810623168945,181,29
+Why do you charge for payments? Why aren't your charges clearly laid out in the agreement?,card_payment_fee_charged,card_payment_fee_charged,0.8992884159088135,191,33
+Why was I charged a fee when I paid with card?,card_payment_fee_charged,card_payment_fee_charged,0.41812896728515625,185,35
+Why do you charge fees on card payments?,card_payment_fee_charged,card_payment_fee_charged,0.46846485137939453,182,31
+Why was a charged a fee for using the card?,card_payment_fee_charged,card_payment_fee_charged,0.4714322090148926,184,35
+They charged me for paying with my card.,card_payment_fee_charged,card_payment_fee_charged,0.45913124084472656,182,35
+"I completed an in country transfer a few days ago and was sure to check the account information several times since the transaction was completed, but the funds are still not available. What is the problem?",transfer_not_received_by_recipient,transfer_not_received_by_recipient,0.36293745040893555,212,31
+My money transfer has not arrived.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,0.2599947452545166,180,34
+I am still waiting for a transaction to be completed,transfer_not_received_by_recipient,pending_card_payment,0.4660923480987549,183,60
+How can the recipient see my money transaction?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,0.3580291271209717,182,53
+I transferred money but the recipient says it has not arrived. Why would this be?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,0.5684554576873779,190,35
+The transfer I did hasn't arrived,transfer_not_received_by_recipient,transfer_not_received_by_recipient,0.3199477195739746,179,30
+how long do money transfers take?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,0.48409509658813477,180,70
+I transferred some money and it didint arrive,transfer_not_received_by_recipient,transfer_not_received_by_recipient,0.5714795589447021,182,34
+The receipient doesn't see my money transfer.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,0.47461700439453125,182,34
+"I transferred the rent payment for my new place a couple days ago but the landlord says it's not there yet, despite showing up as done on my side. I checked the account number I sent it to and it's definitely correct. Can you please verify if the transaction really went through or not?",transfer_not_received_by_recipient,transfer_not_received_by_recipient,0.44924378395080566,231,31
+"The day before yesterday, I performed a transfer which was within this country. It still hasn't gone through. Can you check on that? The account number is definitely correct, as I've checked and double checked.",transfer_not_received_by_recipient,transfer_not_received_by_recipient,0.5667810440063477,214,43
+"I'm having a problem with a money transfer.  I sent some money to a friend a couple of hours ago, and they haven't received it yet.  Why hasn't it gotten to them? How long do transfers need to go through?",transfer_not_received_by_recipient,transfer_not_received_by_recipient,0.22468066215515137,220,31
+I transferred some money but the receiver can't pick it up for some reason.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,0.21915769577026367,188,35
+My friend still hasn't gotten a transaction I made.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,0.49443984031677246,183,34
+Im waiting for my transaction to go through.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,0.8209259510040283,182,91
+I sent some money and the receiver can't access it.,transfer_not_received_by_recipient,transfer_not_received_by_recipient,0.3549025058746338,184,35
+I sent my friend some money a few hours ago but she has not received it yet. She really needs it. How long does this take?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,0.5753507614135742,202,31
+When will my funds transfer?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,0.26014113426208496,179,56
+"How long do transfers need to come through? I sent some money to a friend, she needs it urgently, but seems it's still not there yet after a couple hours.",transfer_not_received_by_recipient,transfer_not_received_by_recipient,0.5685830116271973,207,35
+How long until my friend receives my transaction?,transfer_not_received_by_recipient,transfer_not_received_by_recipient,0.46956324577331543,182,35
+"My card payment is still on hold, why is it so?",pending_card_payment,pending_card_payment,0.4371318817138672,186,24
+Why is my payment pending?,pending_card_payment,pending_card_payment,0.32746148109436035,179,24
+My card payment is still pending.,pending_card_payment,pending_card_payment,0.53515625,180,42
+How do i finalize a card payment,pending_card_payment,pending_card_payment,0.45014429092407227,180,58
+"I recently made a payment, and it is showing up in my account as ""pending"". What does that mean?",pending_card_payment,pending_card_payment,0.66703200340271,196,24
+What does it mean by pending payment?,pending_card_payment,pending_card_payment,0.34116196632385254,181,33
+I bought some stuff this morning but the payment shows as pending,pending_card_payment,pending_card_payment,0.47925281524658203,185,24
+How long does an item I bought show as pending?,pending_card_payment,pending_card_payment,0.26059603691101074,184,35
+I would like to know why my purchases from this morning are still pending.,pending_card_payment,pending_card_payment,0.5535225868225098,188,24
+My card payment is pending.,pending_card_payment,pending_card_payment,0.26314711570739746,179,24
+I made a purchase and it says it's pending. What does that mean?,pending_card_payment,pending_card_payment,0.2605719566345215,188,24
+How long do card transactions take to clear?,pending_card_payment,pending_card_payment,0.47176361083984375,182,43
+what does pending mean?,pending_card_payment,pending_card_payment,0.464418888092041,178,42
+How long will this card payment stay pending?,pending_card_payment,pending_card_payment,0.35318684577941895,182,24
+Why would I have a pending payment?,pending_card_payment,pending_card_payment,0.25504183769226074,181,24
+"My card is still pending, I've been waiting a while.",pending_card_payment,pending_card_payment,0.35868382453918457,185,40
+How long does it take to authorise a payment?,pending_card_payment,pending_card_payment,0.5640888214111328,184,42
+I had a payment that I made and it's been some amount of time and would like to know when it's suppose to go though.,pending_card_payment,pending_card_payment,0.4679124355316162,199,33
+I have paid by my card but payment is still its coming as pending. I think there is some issue please check and let me know when the status will complete.,pending_card_payment,pending_card_payment,0.36632204055786133,206,24
+I have a pending payment in my account that I paid a while back ago and it still hasnt gone through. Why would it show pending for so long?,pending_card_payment,pending_card_payment,0.3787214756011963,205,24
+My credit card was declined.,declined_card_payment,declined_card_payment,0.3520166873931885,179,25
+Why was my card payment declined?,declined_card_payment,declined_card_payment,0.25980496406555176,180,23
+My card was declined in a shop,declined_card_payment,declined_card_payment,0.25886058807373047,180,26
+Why did it decline my payment?,declined_card_payment,declined_card_payment,0.5702848434448242,180,33
+Can you look at my account ans see why my card was declined,declined_card_payment,declined_card_payment,0.17738699913024902,186,29
+Why was a transaction on my card declined?,declined_card_payment,declined_card_payment,0.23872613906860352,182,25
+"My latest payment was declined, I was told everything was back to working order. What happened?",declined_card_payment,declined_card_payment,0.24995875358581543,192,37
+Why are you declining my payment? Everything was fine.,declined_card_payment,declined_card_payment,0.399336576461792,184,30
+I have no idea why my card payment did not work.,declined_card_payment,declined_card_payment,0.3898603916168213,185,30
+"My card was rejected at the store for some reason, can you look into this for me?",declined_card_payment,declined_card_payment,0.4991590976715088,192,26
+Please explain why my card was declined?,declined_card_payment,declined_card_payment,0.2665376663208008,181,25
+Do you know why my card payment is declined?,declined_card_payment,declined_card_payment,0.47019314765930176,183,44
+Why was my Payment declined,declined_card_payment,declined_card_payment,0.4617280960083008,178,33
+They declined my card payment.,declined_card_payment,declined_card_payment,0.4682745933532715,179,46
+Why has my card payment been declined?,declined_card_payment,declined_card_payment,0.46327972412109375,181,41
+"I finally got my new card and was very excited to use it today. However, my payment kept declining. What is happening?",declined_card_payment,declined_card_payment,0.46928930282592773,199,30
+My card didn't work in one of the shops.,declined_card_payment,card_not_working,0.46785855293273926,183,27
+Card payment declined?,declined_card_payment,declined_card_payment,0.47205352783203125,177,31
+"I tried using my card and it kept getting declined, Why?",declined_card_payment,declined_card_payment,0.5679600238800049,186,29
+How do you fix  my card payment?,declined_card_payment,declined_card_payment,0.2624967098236084,182,64
+I have a top up that didn't go through.  Why?,top_up_failed,top_up_failed,0.35800886154174805,186,24
+"So, I tried topping up my card for the today. Unfortunately, it failed. A couple of days back I used it and it works fine. Can you double check and tell me what's going on?",top_up_failed,top_up_failed,0.24294114112854004,214,25
+Why did the app deny my top up?,top_up_failed,top_up_failed,0.4856138229370117,182,24
+My top up didn't work.,top_up_failed,top_up_failed,0.2598421573638916,179,24
+Why would my topup not go through?,top_up_failed,top_up_failed,0.468395471572876,182,38
+Why did my top up not work?,top_up_failed,top_up_failed,0.45526885986328125,181,41
+Why was my top-up unsuccessful?,top_up_failed,top_up_failed,0.4439272880554199,180,24
+I need to know why my credit card was declined for top up? What is the deal here and why did it not go through?,top_up_failed,top_up_failed,0.2813231945037842,200,48
+The app denied my top-up,top_up_failed,top_up_failed,0.2628135681152344,179,24
+can you check why I wasn't able to top up?,top_up_failed,top_up_failed,0.26389551162719727,184,24
+"My top-up failed, WHY?",top_up_failed,top_up_failed,0.3605039119720459,180,24
+I tried to top up. Why was it denied?,top_up_failed,top_up_failed,0.1718437671661377,184,24
+What's the deal? My card was just denied for top up. Why is it not going through?,top_up_failed,top_up_failed,0.45456480979919434,193,35
+I don't think my top up is working correctly,top_up_failed,top_up_failed,0.2636229991912842,182,42
+Why can't I top up?,top_up_failed,top_up_failed,0.1837003231048584,179,25
+My top-up has failed.,top_up_failed,top_up_failed,0.5463852882385254,179,22
+Problems with top up,top_up_failed,top_up_failed,0.177398681640625,177,41
+How do I know if my top up was unsuccessful?,top_up_failed,top_up_failed,0.5555422306060791,184,36
+I'm pretty sure my top up failed. How do I fix this?,top_up_failed,top_up_failed,0.3640449047088623,187,41
+Can you tell me why my top up didn't work?,top_up_failed,top_up_failed,0.26465392112731934,184,42
+the balance on my account didnt change when i transferred money,balance_not_updated_after_bank_transfer,balance_not_updated_after_bank_transfer,0.46584033966064453,184,41
+How long will it take for my transferred money to show up?,balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.836655855178833,186,31
+Why didn't my balance change after I transferred some money?,balance_not_updated_after_bank_transfer,balance_not_updated_after_bank_transfer,0.3031578063964844,184,26
+How long does it take for an international transfer into my account?,balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.5705807209014893,186,127
+When will my transfer be available in my account.,balance_not_updated_after_bank_transfer,balance_not_updated_after_bank_transfer,0.569239616394043,183,126
+I transferred some money but I think it has gotten lost somewhere.,balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.5713307857513428,186,31
+How long does a UK transfer take?,balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.4644622802734375,181,77
+I made an out of country transfer and it hasn't went through yet.,balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.4716479778289795,187,42
+I can't see my latest bank transfer,balance_not_updated_after_bank_transfer,balance_not_updated_after_bank_transfer,0.26226067543029785,180,49
+I made a transfer and it doesnt' show up in my account.,balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.6721005439758301,187,85
