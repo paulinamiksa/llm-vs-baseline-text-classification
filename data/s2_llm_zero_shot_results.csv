@@ -189,3 +189,13 @@ How long does a UK transfer take?,balance_not_updated_after_bank_transfer,transf
 I made an out of country transfer and it hasn't went through yet.,balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.4716479778289795,187,42
 I can't see my latest bank transfer,balance_not_updated_after_bank_transfer,balance_not_updated_after_bank_transfer,0.26226067543029785,180,49
 I made a transfer and it doesnt' show up in my account.,balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.6721005439758301,187,85
+I transferred some money but it is yet to arrive.,balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.5587103366851807,184,34
+Why is my balance the same?  I processed a transfer.,balance_not_updated_after_bank_transfer,balance_not_updated_after_bank_transfer,0.44563913345336914,186,31
+Why don't I have my transfer?,balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.49602341651916504,180,44
+How long until my transfer will be available to me,balance_not_updated_after_bank_transfer,balance_not_updated_after_bank_transfer,0.4674208164215088,183,136
+Why doesn't it show that I did a balance transfer?,balance_not_updated_after_bank_transfer,balance_not_updated_after_bank_transfer,0.385326623916626,184,40
+"I made a bank transfer a couple of hours ago from my UK account.  It hasn't appeared, can you check to make sure it went through?",balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.21312451362609863,203,31
+"Hey, I try to make a bank transfer from my UK account a few hours ago, but it haven't show up yet. Please check my account to make sure everything alright with it?",balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.4291970729827881,210,31
+Where is my money? I transfered it and it isn't in my account.,balance_not_updated_after_bank_transfer,balance_not_updated_after_bank_transfer,0.5290307998657227,189,71
+I need to know the time frame that is typical for a transfer from a UK account. I just made a transfer and it doesn't appear. I want to make sure everything is okay.,balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,0.3580324649810791,210,51
+My account balance has not gone up even though I just transferred money into it,balance_not_updated_after_bank_transfer,balance_not_updated_after_bank_transfer,0.36663055419921875,188,31
