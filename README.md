@@ -108,7 +108,15 @@ To keep the evaluation honest, the threshold is **chosen on sample 1** and **tes
 
 All 12 baseline errors on sample 1 have confidence below 0.5 (median 0.27, vs 0.58 for correct answers), so low confidence is a good signal of likely errors. A threshold of 0.3 is the lowest one that reaches the best accuracy while sending only 13% of messages to the LLM. Because it was chosen on sample 1, the 0.970 there is optimistic; sample 2 gives the honest estimate.
 
+![Hybrid approach: accuracy vs share of messages sent to the LLM](figures/hybrid_curve.png)
+
+**Cost:** at the listed Groq price, sending every message to the LLM costs about $136 per 1 million messages. The hybrid with threshold 0.3 sends only 13% of them, so it costs about **$18** – while being more accurate than either model alone on sample 1.
+
 **Sample 2:** the API runs are in progress (the free tier allows 100 requests per day, so 400 calls take about 5 days; see "How to run"). Results will be added here.
+
+## Code and tests
+
+The prompt building, the API call and the validation of the answers are also available as a small module, `src/classify.py`. Unit tests in `tests/` (run with `pytest`) check, for example, that an answer outside the allowed categories or broken JSON is counted as `INVALID`, and that the prompt contains every category. The Groq client is replaced by a fake object, so the tests never call the API. GitHub Actions runs the tests on every push.
 
 ## Limitations
 
@@ -135,11 +143,19 @@ All 12 baseline errors on sample 1 have confidence below 0.5 (median 0.27, vs 0.
 │   ├── llm_few_shot_results.csv          # prompt with 2 examples per category
 │   ├── s2_llm_zero_shot_results.csv      # sample 2: zero-shot (filled over several days)
 │   └── s2_llm_descriptions_results.csv   # sample 2: descriptions prompt (filled over several days)
+├── figures/
+│   └── hybrid_curve.png                  # accuracy vs share of messages sent to the LLM
 ├── notebooks/
 │   ├── 01_baseline.ipynb                 # TF-IDF + logistic regression, learning curve
 │   ├── 02_llm_zero_shot.ipynb            # zero-shot LLM, evaluation, McNemar, cost at scale
 │   ├── 03_prompt_variants.ipynb          # prompt experiments and comparison
 │   └── 04_fresh_sample_and_hybrid.ipynb  # hybrid approach and confirmation on a fresh sample
+├── src/
+│   └── classify.py                       # prompt, API call and answer validation
+├── tests/
+│   └── test_classify.py                  # unit tests with a fake API client (pytest)
+├── .github/workflows/tests.yml           # runs the tests on every push
+├── pytest.ini
 ├── requirements.txt
 └── README.md
 ```
@@ -165,4 +181,4 @@ All 12 baseline errors on sample 1 have confidence below 0.5 (median 0.27, vs 0.
 
 ## Tools
 
-Python, pandas, scikit-learn, SciPy, Jupyter, Groq API, Git.
+Python, pandas, scikit-learn, SciPy, matplotlib, Jupyter, Groq API, pytest, GitHub Actions, Git.
